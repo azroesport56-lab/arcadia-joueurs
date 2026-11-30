@@ -2,24 +2,19 @@
   "name": "[FR] Arcadia - https://discord.gg/f5UAY5g65E",
   "map": "arcadia_lakeside",
   "mission": "Arcadia",
-  "players": 3,
+  "players": 2,
   "maxPlayers": 146,
   "list": [
     {
-      "name": "Thomas mosca [Arma RP]",
-      "score": 1,
-      "duration": 6193
+      "name": "Steve Maroni",
+      "score": 0,
+      "duration": 15007
     },
     {
-      "name": "Igor Pakarev",
+      "name": "Axel Polboy [MiamiBoyzz]",
       "score": 0,
-      "duration": 4412
-    },
-    {
-      "name": "Ryan Air",
-      "score": 0,
-      "duration": 106
+      "duration": 10350
     }
   ],
-  "updatedAt": "2026-11-30T10:35:34.791Z"
+  "updatedAt": "2026-11-30T23:39:15.893Z"
 }
