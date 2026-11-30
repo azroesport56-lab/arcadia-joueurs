@@ -2,19 +2,24 @@
   "name": "[FR] Arcadia - https://discord.gg/f5UAY5g65E",
   "map": "arcadia_lakeside",
   "mission": "Arcadia",
-  "players": 2,
+  "players": 3,
   "maxPlayers": 146,
   "list": [
     {
-      "name": "John Carter",
-      "score": 0,
-      "duration": 1967
+      "name": "Thomas mosca [Arma RP]",
+      "score": 1,
+      "duration": 6193
     },
     {
-      "name": "Bob Arthur",
+      "name": "Igor Pakarev",
       "score": 0,
-      "duration": 1928
+      "duration": 4412
+    },
+    {
+      "name": "Ryan Air",
+      "score": 0,
+      "duration": 106
     }
   ],
-  "updatedAt": "2026-11-30T01:39:33.305Z"
+  "updatedAt": "2026-11-30T10:35:34.791Z"
 }
