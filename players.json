@@ -2,14 +2,8 @@
   "name": "[FR] Arcadia - https://discord.gg/f5UAY5g65E",
   "map": "arcadia_lakeside",
   "mission": "Arcadia",
-  "players": 1,
+  "players": 0,
   "maxPlayers": 146,
-  "list": [
-    {
-      "name": "Alan Walker",
-      "score": 0,
-      "duration": 44
-    }
-  ],
-  "updatedAt": "2026-12-29T22:25:38.134Z"
+  "list": [],
+  "updatedAt": "2026-12-30T02:53:06.853Z"
 }
